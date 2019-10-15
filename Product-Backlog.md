@@ -1,6 +1,7 @@
 Product Backlog
-•	Moods
-o	US 01.01.01
+Moods
+
+US 01.01.01
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. (Low 3) 
 
 US 01.02.01
@@ -14,39 +15,45 @@ As a participant, I want to edit the details of a given mood event of mine so th
 
 US 01.05.01
 As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. (Low 1) 
-•	Other Mood Details
-o	US 02.01.01
+
+Other Mood Details
+US 02.01.01
 As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words) so I can better keep track of why I am in that mood.  (Low 2)
 
 US 02.02.01
 As a participant, I want to express the reason why for a mood event using a photograph so that I have more accurate recordings of my moods and reasons. (Medium 3)
 US 02.03.01
 As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations.  (Low 2) 
-•	Profile
-o	US 03.01.01
+
+Profile
+US 03.01.01
 As a user, I want a profile with a unique username so that I can access specifically my own moods.  (Low 2) 
-•	Mood History
-o	US 04.01.01
-As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. 
-o	US 04.02.01 (Medium 4)
+
+Mood History
+US 04.01.01
+As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. (Medium 4)
+US 04.02.01 
 As a participant, I want to filter my mood history list to show only mood events with a particular emotional state to better determine what puts me in those specific moods and not have to sift through all my mood events.  (Medium 3)
-•	Mood Following and Sharing 
-o	US 05.01.01
+
+Mood Following and Sharing 
+US 05.01.01
 As a participant, I want to ask another participant to follow their most recent mood event to keep track of colleagues moods for a better understanding of the work environment. (Medium 3)
 
 US 05.02.01
 As a participant, I want to grant another participant permission to follow my most recent mood event so that they can see my moods only if I want them to.  (High 4)
-o	
+	
 US 05.03.01
 As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) to see the most current representation of their moods and understand where they are emotionally. (High 4)
-•	Geolocation and Maps
-o	US 06.01.01
+
+Geolocation and Maps
+US 06.01.01
 As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place.  (High 3) 
 
-
-o	US 06.02.01
+US 06.02.01
 As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) to have an easier time generalising what moods I have where.  (High 5)
 
 US 06.03.01
 As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) to see the moods of colleagues where they are and if they confide with my moods in the same area.  (High 5)
+
+Current Total Done: 0/49
 
