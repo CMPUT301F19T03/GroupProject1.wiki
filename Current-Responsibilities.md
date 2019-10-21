@@ -1,4 +1,12 @@
 Welcome to the GroupProject wiki!
+Till Halfway: 3 Sprints
+
+1st Sprint:21-27th
+
+2nd Sprint: 28th-3rd
+
+3rd Sprint:4th-8th 
+
 
 Current Work to be done is 
 ----------------------------------------
