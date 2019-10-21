@@ -1,8 +1,14 @@
 Welcome to the GroupProject wiki!
-Till Halfway: 3 Sprints
+Till Halfway: 3 Sprints. In order to get to the halfpoint mark of our product backlog we need to have 7 Story points done per sprint 
 
 1st Sprint:21-27th
+US 01.01.01 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. 
 
+US 01.02.01 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view so that I can at a glance easily see what my moods have been like recently.
+
+Profile US 03.01.01 As a user, I want a profile with a unique username so that I can access specifically my own moods.
+
+Total: 7 Points
 2nd Sprint: 28th-3rd
 
 3rd Sprint:4th-8th 
