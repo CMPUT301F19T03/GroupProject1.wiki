@@ -55,5 +55,5 @@ As a participant, I want to see a map of the mood events (showing their emotiona
 US 06.03.01
 As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) to see the moods of colleagues where they are and if they confide with my moods in the same area.  (High 5)
 
-Current Total Done: 0/49
+Current Total Done: 0/42
 
