@@ -13,6 +13,8 @@ Profile US 03.01.01 As a user, I want a profile with a unique username so that I
 
 UI Storyboard Redesign - Tim 
 
+UML Redesign - Ansh
+
 Total: 7 Points
 
 2nd Sprint: 28th-3rd
