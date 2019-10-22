@@ -12,6 +12,7 @@ US 01.02.01 As a participant, I want consistent emoticons and colors to depict a
 Profile US 03.01.01 As a user, I want a profile with a unique username so that I can access specifically my own moods. - Chris 
 
 UI Storyboard Redesign - Tim 
+
 Total: 7 Points
 
 2nd Sprint: 28th-3rd
