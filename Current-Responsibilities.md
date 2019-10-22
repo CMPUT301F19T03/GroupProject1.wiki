@@ -22,7 +22,10 @@ Total: 7 Points
 Done
 ----------------------------------------
 Have these 4 things done by next monday, 14th. Has to be done by the 18th at 5pm <br/>
-Product Backlog: Tim - Done (Monday) <br/>
-User Interface Mockups and Storyboard Sequences: Tim, Maria - Done (Monday) <br/>
-Object-Oriented Analysis: Chris, Allen, Ansh <br/> doc/301Project2UML.PNG
+Product Backlog: Tim - Done (Monday) <br/> 
+https://github.com/CMPUT301F19T03/GroupProject1/wiki/Product-Backlog
+User Interface Mockups and Storyboard Sequences: Tim, Maria - Done (Monday) <br/> https://github.com/CMPUT301F19T03/GroupProject1/blob/master/doc/Storyboard.png
+Object-Oriented Analysis: Chris, Allen, Ansh <br/>
+https://github.com/CMPUT301F19T03/GroupProject1/blob/master/doc/301Project2UML.PNG
 Glossary and Information Sources: Nicholas
+https://github.com/CMPUT301F19T03/GroupProject1/wiki/Glossary
