@@ -18,6 +18,10 @@ Edit
 -----------------------------------------------
 ![Edit](https://i.imgur.com/Xis0GaV.png)
 
+View
+-----------------------------------------------
+![View](https://i.imgur.com/a52VMmI.png)
+
 Filter
 -----------------------------------------------
 ![Filter](https://i.imgur.com/sGPjvLX.png)
@@ -29,3 +33,18 @@ Follow
 Requests
 -----------------------------------------------
 ![Requests](https://i.imgur.com/fLwyLXY.png)
+
+Followed History
+-----------------------------------------------
+![Followed History](https://i.imgur.com/rp48ujA.png)
+
+User Map
+-----------------------------------------------
+![User Map](https://i.imgur.com/vwXAfrJ.png)
+
+Followed Map
+-----------------------------------------------
+![Followed Map](https://i.imgur.com/Ty63vTv.png)
+
+
+
