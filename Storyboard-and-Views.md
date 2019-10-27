@@ -4,4 +4,4 @@ Storyboard
 
 Login Screen
 ------------------------------------------------
-![Login](https://i.imgur.com/F20ujOI.png)
+![Login](https://i.imgur.com/fr20hxD.png)
