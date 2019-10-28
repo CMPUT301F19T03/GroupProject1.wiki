@@ -19,8 +19,20 @@ UML Redesign - Ansh
 Total: 7 Points
 
 2nd Sprint: 28th-3rd
+----------------------------------------
+As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. (Medium 4) 
 
-3rd Sprint:4th-8th 
+US 01.03.01 As a participant, I want to view a given mood event and all its available details so I can see all the details I entered. (Low 1)
+
+US 01.04.01 As a participant, I want to edit the details of a given mood event of mine so that if I feel something was incorrect I can correct it. (Low 2)
+
+Creating UI templates
+
+Test Cases for: US 01.01.01
+
+Total Points: 7
+
+3rd Sprint:4th-8th
 
 
 Done
