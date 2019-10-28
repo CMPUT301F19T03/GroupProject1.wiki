@@ -30,8 +30,10 @@ US 03.01.01
 As a user, I want a profile with a unique username so that I can access specifically my own moods.  (Low 2) 
 
 Mood History
+
 US 04.01.01
 As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. (Medium 4)
+
 US 04.02.01 
 As a participant, I want to filter my mood history list to show only mood events with a particular emotional state to better determine what puts me in those specific moods and not have to sift through all my mood events.  (Medium 3)
 
