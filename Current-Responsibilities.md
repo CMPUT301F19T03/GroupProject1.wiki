@@ -12,7 +12,9 @@ As a participant, I want to view as a list my mood history, sorted by date and t
 
 US 01.03.01 As a participant, I want to view a given mood event and all its available details so I can see all the details I entered. (Low 1) - Chris, Allen 
 
-View Front end design=Ansh
+UML Redesign - Ansh 
+
+UI Templates - Tim
 
 US 01.01.01 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. - Nicholas
 
@@ -34,8 +36,6 @@ US 01.02.01 As a participant, I want consistent emoticons and colors to depict a
 Profile US 03.01.01 As a user, I want a profile with a unique username so that I can access specifically my own moods. - Chris Mostly
 
 UI Storyboard Redesign - Tim Done
-
-UML Redesign - Ansh 
 
 Total: 7 Points
 
