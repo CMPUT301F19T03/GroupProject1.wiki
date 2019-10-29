@@ -26,7 +26,7 @@ Total Points: 7
 Done
 ----------------------------------------
 1st Sprint:21-27th
-----------------------------------------
+-----------
 US 01.01.01 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. - Nicholas - Done (To what we specified)
 
 US 01.02.01 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view so that I can at a glance easily see what my moods have been like recently. - Maria Done
