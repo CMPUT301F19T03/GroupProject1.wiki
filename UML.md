@@ -1,1 +1,1 @@
-![UML](https://drive.google.com/file/d/15BlYL2wtzF5kGKEN84CORNQQbJ1Tvhxe/view?usp=sharing)
+![UML](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/UML.png)
