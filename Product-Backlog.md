@@ -64,3 +64,9 @@ Current Total Done: 11/42
 | US 01.01.01  | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods.  | Low  | 3  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
+
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
