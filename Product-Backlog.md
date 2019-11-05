@@ -66,7 +66,7 @@ Current Total Done: 11/42
 
 
 
-| Command | Description |
+| Requirement ID | Requirement Name | 
 | --- | --- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
