@@ -66,7 +66,7 @@ Current Total Done: 11/42
 
 
 
-| Requirement ID | Requirement Name | 
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- |
+| US 01.01.01 | A | A | A | A |
+
