@@ -66,3 +66,5 @@ Current Total Done: 11/42
 | 3 | US 01.03.01 | Viewing History Events | As a participant, I want to view a given mood event and all its available details so I can see all the details I entered.  | Low | 1 |
 | 4 | US 01.04.01 | Edit History Events | As a participant, I want to edit the details of a given mood event of mine so that if I feel something was incorrect I can correct it. | Low | 2 |
 | 5 | US 01.05.01 | Delete History Events | As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. | Low | 1 |
+| 6 | US 02.01.01 | Express a Reason | As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words) so I can better keep track of why I am in that mood. | Low | 2 |
+| 7 | US 02.02.01 | Photograph Attachment | As a participant, I want to express the reason why for a mood event using a photograph so that I have more accurate recordings of my moods and reasons. | Medium | 3 |
