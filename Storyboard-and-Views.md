@@ -12,11 +12,11 @@ Mood History
 
 Add
 -----------------------------------------------
-![Add](https://i.imgur.com/3mkRaoS.png)
+![Add](https://i.imgur.com/HgplycC.png)
 
 Edit
 -----------------------------------------------
-![Edit](https://i.imgur.com/Xis0GaV.png)
+![Edit](https://i.imgur.com/IvgHopE.png)
 
 View
 -----------------------------------------------
@@ -44,7 +44,7 @@ User Map
 
 Followed Map
 -----------------------------------------------
-![Followed Map](https://i.imgur.com/Ty63vTv.png)
+![Followed Map](https://i.imgur.com/DPubRUB.png)
 
 
 
