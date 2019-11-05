@@ -8,7 +8,6 @@ Till Halfway: 3 Sprints. In order to get to the halfpoint mark of our product ba
 
 3rd Sprint:4th-8th
 ----------------------------------------
-Testing - UI - Allen 
 
 Geolocation: US 06.01.01 As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place. (High 3) - Chris
 
@@ -31,7 +30,7 @@ As a participant, I want to edit the details of a given mood event of mine so th
 
 US 06.02.01 As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) to have an easier time generalising what moods I have where. (High 5) - Allen, Chris
 
-US 06.01.01 As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place. (High 3) - Tim, Maria
+Mood Following and Sharing US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event to keep track of colleagues moods for a better understanding of the work environment. (Medium 3) - Tim, Maria
 
 UML Updating with current set up. - Ansh
 
