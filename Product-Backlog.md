@@ -68,3 +68,5 @@ Current Total Done: 11/42
 | 5 | US 01.05.01 | Delete History Events | As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. | Low | 1 |
 | 6 | US 02.01.01 | Express a Reason | As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words) so I can better keep track of why I am in that mood. | Low | 2 |
 | 7 | US 02.02.01 | Photograph Attachment | As a participant, I want to express the reason why for a mood event using a photograph so that I have more accurate recordings of my moods and reasons. | Medium | 3 |
+| 8 | US 02.03.01 | Specify Social Interaction | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations. | Low | 2 |
+| 9 | US 03.01.01 | Profile | As a user, I want a profile with a unique username so that I can access specifically my own moods. | Low | 2 |
