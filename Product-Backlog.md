@@ -61,6 +61,6 @@ Current Total Done: 11/42
 
 | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- |
-| US 01.01.01 | Add Mood Event Attributes | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. | Low | 2 |
+| US 01.01.01 | Add Mood Event Attributes | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. | Low | 3 |
 | US 01.02.01 | Colors and Emoticons | As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view so that I can at a glance easily see what my moods have been like recently. | Medium | 2 |
 
