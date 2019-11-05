@@ -64,4 +64,5 @@ Current Total Done: 11/42
 | 1 | US 01.01.01 | Add Mood Event Attributes | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. | Low | 3 |
 | 2 | US 01.02.01 | Colors and Emoticons | As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view so that I can at a glance easily see what my moods have been like recently. | Medium | 2 |
 | 3 | US 01.03.01 | Viewing History Events | As a participant, I want to view a given mood event and all its available details so I can see all the details I entered.  | Low | 1 |
-
+| 4 | US 01.04.01 | Edit History Events | As a participant, I want to edit the details of a given mood event of mine so that if I feel something was incorrect I can correct it. | Low | 2 |
+| 5 | US 01.05.01 | Delete History Events | As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. | Low | 1 |
