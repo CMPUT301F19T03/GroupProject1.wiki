@@ -68,5 +68,5 @@ Current Total Done: 11/42
 
 | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- |
-| US 01.01.01 | A | A | A | A |
+| US 01.01.01 | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. | A | A | A |
 
