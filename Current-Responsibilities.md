@@ -32,37 +32,26 @@ READING WEEK Story Points: 10
 
 COMPLETED WORK/SPRINTS
 ----------------------------------------
-1st Sprint:21-27th
 
-US 01.01.01 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. - Nicholas - Done (To what we specified)
+SPRINT 2: 28th October - 3rd November Story Points: 7. Done: 7
 
-US 01.02.01 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view so that I can at a glance easily see what my moods have been like recently. - Maria Done
+| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- | --- |
+| Tim and Maria | N/A | US 04.01.01 | Mood History List | As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. | Medium | 4 |
+| Chris and Allen | US 01.03.01 | Viewing History Events | As a participant, I want to view a given mood event and all its available details so I can see all the details I entered.  | Low | 1 |
+| Ansh | N/A | UML Redesign | UML Redesign according to instructions by TA | N/A | N/A |
+| Tim | N/A | UI Templates | Creating basic layout of UI in project so that back end programmers have something to work off | N/A | N/A |
+| Nicholas | US 01.01.01 | Add Mood Event Attributes | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. | Low | 3 |
 
-Profile US 03.01.01 As a user, I want a profile with a unique username so that I can access specifically my own moods. - Chris Mostly
+1st Sprint:21st - 27th October Story Points: 7 Done: 4 
 
-UI Storyboard Redesign - Tim Done
-
-Total: 7 Points
-
-Done 4/7 Points
-
-
-2nd Sprint: 28th-3rd
-----------------------------------------
-As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. (Medium 4) Tim, Maria - DONE 
-
-US 01.03.01 As a participant, I want to view a given mood event and all its available details so I can see all the details I entered. (Low 1) - Chris, Allen - DONE
-
-UML Redesign - Ansh  -DONE
-
-UI Templates - Tim - DONE
-
-US 01.01.01 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. - Nicholas -DONE
-
-
-
-Total Points: 7
-7/7
+| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- | --- |
+| Tim | N/A | Storyboard Redesign| Storyboard Redesign according to instructions by TA | N/A | N/A |
+| Maria | US 01.02.01 | Colors and Emoticons | As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view so that I can at a glance easily see what my moods have been like recently. | Medium | 2 |
+| Nicholas | US 01.01.01 | Add Mood Event Attributes | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. | Low | 3 | 
+| Chris and Allen | US 03.01.01 | Profile | As a user, I want a profile with a unique username so that I can access specifically my own moods. | Low | 2 |
+| Ansh | N/A | UML Redesign | UML Redesign according to instructions by TA | N/A | N/A |
 
 Pre-sprint development
 
