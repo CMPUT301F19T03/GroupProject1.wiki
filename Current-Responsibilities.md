@@ -1,6 +1,6 @@
 Welcome to the GroupProject wiki!
 
-Current Work to be done is 
+CURRENT WORK/SPRINT
 ----------------------------------------
 Till Halfway: 3 Sprints. In order to get to the halfpoint mark of our product backlog we need to have 7 Story points done per sprint 
 
@@ -36,8 +36,10 @@ UML Updating with current set up. - Ansh
 
 Total:10
 
+PLANNED WORK/SPRINTS
+----------------------------------------
 
-Done
+COMPLETED WORK/SPRINTS
 ----------------------------------------
 1st Sprint:21-27th
 
