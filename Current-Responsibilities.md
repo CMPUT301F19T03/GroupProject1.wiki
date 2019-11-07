@@ -4,6 +4,7 @@ CURRENT WORK/SPRINT
 ----------------------------------------
 Till Halfway: 3 Sprints. In order to get to the halfpoint mark of our product backlog we need to have 7 Story points done per sprint 
 SPRINT 3: 4th - 8th November. Total Story Points: 9
+
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
 | Chris | US 06.01.01 | Attach Location | As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place. | High | 3 |
