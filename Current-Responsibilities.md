@@ -41,7 +41,7 @@ SPRINT 2: 28th October - 3rd November Story Points: 7. Done: 7
 | Tim | N/A | UI Templates | Creating basic layout of UI in project so that back end programmers have something to work off | N/A | N/A |
 | Nicholas | US 01.01.01 | Add Mood Event Attributes | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can keep detailed track of my moods. | Low | 3 |
 
-1st Sprint:21st - 27th October Story Points: 7 Done: 4 
+SPRINT 1 :21st - 27th October Story Points: 7 Done: 4 
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
