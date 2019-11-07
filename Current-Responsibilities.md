@@ -2,8 +2,6 @@ Welcome to the GroupProject wiki!
 
 CURRENT WORK/SPRINT
 ----------------------------------------
-Till Halfway: 3 Sprints. In order to get to the halfway mark of our product backlog we need to have 7 Story points done per sprint 
-
 SPRINT 3: 4th - 8th November. Total Story Points: 9
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
