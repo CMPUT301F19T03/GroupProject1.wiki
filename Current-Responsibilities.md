@@ -11,7 +11,7 @@ SPRINT 3: 4th - 8th November. Total Story Points: 9
 | Nicholas | US 01.05.01 | Delete History Events | As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. | Low | 1 |
 | Tim | N/A | Documentation Touch Ups | Fixing issues with UML Diagram, adding to it, fixing errors on Storyboard, and redeveloping the Product Backlog and Current Responsibilities entries | N/A | N/A |
 | Ansh | US 02.03.01 | Specify Social Interaction | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations. | Low | 2 |
-| Maria | Test Case Development | Development of further Test Cases for our currently implemented systems, this is not her job alone as we will of course help develop test cases where code is unclear, she is assigned as a primary developer| N/A | N/A | 
+| Maria | N/A |Test Case Development | Development of further Test Cases for our currently implemented systems, this is not her job alone as we will of course help develop test cases where code is unclear, she is assigned as a primary developer | N/A | N/A | 
 
 3rd Sprint:4th-8th
 ----------------------------------------
