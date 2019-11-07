@@ -2,7 +2,8 @@ Welcome to the GroupProject wiki!
 
 CURRENT WORK/SPRINT
 ----------------------------------------
-Till Halfway: 3 Sprints. In order to get to the halfpoint mark of our product backlog we need to have 7 Story points done per sprint 
+Till Halfway: 3 Sprints. In order to get to the halfway mark of our product backlog we need to have 7 Story points done per sprint 
+
 SPRINT 3: 4th - 8th November. Total Story Points: 9
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
@@ -10,27 +11,9 @@ SPRINT 3: 4th - 8th November. Total Story Points: 9
 | Chris | US 06.01.01 | Attach Location | As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place. | High | 3 |
 | Allen | US 04.02.01  | Mood Filter | As a participant, I want to filter my mood history list to show only mood events with a particular emotional state to better determine what puts me in those specific moods and not have to sift through all my mood events. | Medium | 3 |
 | Nicholas | US 01.05.01 | Delete History Events | As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. | Low | 1 |
-| Tim | N/A | Documentation Touch Ups | Fixing issues with UML Diagram, adding to it, fixing errors on Storyboard, and redeveloping the Product Backlog and Current Responsibilities entries | N/A | N/A |
+| Tim | N/A | Documentation Touch Ups | Fixing issues with UML Diagram, fixing errors on Storyboard, and redeveloping the Product Backlog and Current Responsibilities entries | N/A | N/A |
 | Ansh | US 02.03.01 | Specify Social Interaction | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations. | Low | 2 |
 | Maria | N/A |Test Case Development | Development of further Test Cases for our currently implemented systems, this is not her job alone as we will of course help develop test cases where code is unclear, she is assigned as a primary developer | N/A | N/A | 
-
-3rd Sprint:4th-8th
-----------------------------------------
-
-Geolocation: US 06.01.01 As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place. (High 3) - Chris
-
-US 04.02.01 As a participant, I want to filter my mood history list to show only mood events with a particular emotional state to better determine what puts me in those specific moods and not have to sift through all my mood events. (Medium 3) - Allen
-
-As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. (Low 1) - Nicholas
-
-Views, UML, Adding Tables to make Product Backlog and Current Responsibilities Legible - Tim
-
-Maria - Test Cases for current 
-
-02.03.01 As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations. (Low 2) - Ansh
-
-Total: 9
-
 
 Reading Week 
 --------------------------
@@ -46,6 +29,14 @@ Total:10
 
 PLANNED WORK/SPRINTS
 ----------------------------------------
+READING WEEK
+
+| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- | --- |
+| Ansh | N/A |UML Updating | UML Updated to reflect current state of program | N/A | N/A |
+| Nicholas | US 01.04.01 | Edit History Events | As a participant, I want to edit the details of a given mood event of mine so that if I feel something was incorrect I can correct it. | Low | 2 |
+
+
 
 COMPLETED WORK/SPRINTS
 ----------------------------------------
