@@ -15,26 +15,18 @@ SPRINT 3: 4th - 8th November. Total Story Points: 9
 | Ansh | US 02.03.01 | Specify Social Interaction | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations. | Low | 2 |
 | Maria | N/A |Test Case Development | Development of further Test Cases for our currently implemented systems, this is not her job alone as we will of course help develop test cases where code is unclear, she is assigned as a primary developer | N/A | N/A | 
 
-Reading Week 
---------------------------
-As a participant, I want to edit the details of a given mood event of mine so that if I feel something was incorrect I can correct it. (Low 2) - Nicholas 
 
-US 06.02.01 As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) to have an easier time generalising what moods I have where. (High 5) - Allen, Chris
-
-Mood Following and Sharing US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event to keep track of colleagues moods for a better understanding of the work environment. (Medium 3) - Tim, Maria
-
-UML Updating with current set up. - Ansh
-
-Total:10
 
 PLANNED WORK/SPRINTS
 ----------------------------------------
-READING WEEK
+READING WEEK Story Points: 10
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
 | Ansh | N/A |UML Updating | UML Updated to reflect current state of program | N/A | N/A |
 | Nicholas | US 01.04.01 | Edit History Events | As a participant, I want to edit the details of a given mood event of mine so that if I feel something was incorrect I can correct it. | Low | 2 |
+| Maria and Tim | US 05.01.01  | Follow Request | As a participant, I want to ask another participant to follow their most recent mood event to keep track of colleagues moods for a better understanding of the work environment. | Medium | 3 |
+| Chris and Allen | US 06.02.01  | Map of User Events | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) to have an easier time generalising what moods I have where. | High | 5 |
 
 
 
