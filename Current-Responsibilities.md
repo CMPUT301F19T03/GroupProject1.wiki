@@ -64,12 +64,10 @@ US 01.01.01 As a participant, I want to add a mood event to my mood history, eac
 Total Points: 7
 7/7
 
-
-Have these 4 things done by next monday, 14th. Has to be done by the 18th at 5pm <br/>
-Product Backlog: Tim - Done (Monday) <br/> 
-https://github.com/CMPUT301F19T03/GroupProject1/wiki/Product-Backlog
-User Interface Mockups and Storyboard Sequences: Tim, Maria - Done (Monday) <br/> https://github.com/CMPUT301F19T03/GroupProject1/blob/master/doc/Storyboard.png
-Object-Oriented Analysis: Chris, Allen, Ansh <br/>
-https://github.com/CMPUT301F19T03/GroupProject1/blob/master/doc/301Project2UML.PNG
-Glossary and Information Sources: Nicholas
-https://github.com/CMPUT301F19T03/GroupProject1/wiki/Glossary
+Pre-sprint development
+| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- | --- |
+| Tim | N/A | Product Backlog | Develop Product Backlog | N/A | N/A | 
+| Tim and Maria | N/A | UI and Storyboard Sequences | Develop UI and Storyboard | N/A | N/A |
+| Allen, Chris and Ansh | N/A |Object Oriented Analysis | Develop UML and other OOD requirements | N/A | N/A |
+| Nicholas | N/A | Glossary and Information Sources | Develop Project Glossary and Information Sources | N/A | N/A | 
