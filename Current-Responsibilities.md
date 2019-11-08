@@ -35,7 +35,7 @@ SPRINT 2: 28th October - 3rd November Story Points: 7. Done: 7
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
-| Tim and Maria | N/A | US 04.01.01 | Mood History List | As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. | Medium | 4 |
+| Tim and Maria | US 04.01.01 | Mood History List | As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) so I can see my most recent mood first and see how I’ve been over a course of time since I’ve started tracking them. | Medium | 4 |
 | Chris and Allen | US 01.03.01 | Viewing History Events | As a participant, I want to view a given mood event and all its available details so I can see all the details I entered.  | Low | 1 |
 | Ansh | N/A | UML Redesign | UML Redesign according to instructions by TA | N/A | N/A |
 | Tim | N/A | UI Templates | Creating basic layout of UI in project so that back end programmers have something to work off | N/A | N/A |
