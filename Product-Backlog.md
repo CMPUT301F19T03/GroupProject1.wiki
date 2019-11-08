@@ -1,6 +1,6 @@
 
 
-Current Total Done: 11/42
+Current Total Done: 19/42
 
 | Issue No | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
