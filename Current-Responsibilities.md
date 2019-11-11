@@ -2,7 +2,7 @@ Welcome to the GroupProject wiki!
 
 CURRENT WORK/SPRINT
 ----------------------------------------
-SPRINT 3: 4th - 8th November. Total Story Points: 9 Done: 6
+SPRINT 3: 4th - 8th November. Total Story Points: 9 Done: 9
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
