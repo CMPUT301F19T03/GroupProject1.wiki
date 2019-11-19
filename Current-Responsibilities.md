@@ -2,20 +2,14 @@ Welcome to the GroupProject wiki!
 
 CURRENT WORK/SPRINT
 ----------------------------------------
-SPRINT 3: 4th - 8th November. Total Story Points: 9 Done: 9
-
-| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
-| --- | --- | --- | --- | --- | --- |
-| Chris | US 06.01.01 | Attach Location | As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place. | High | 3 |
-| Allen | US 04.02.01  | Mood Filter | As a participant, I want to filter my mood history list to show only mood events with a particular emotional state to better determine what puts me in those specific moods and not have to sift through all my mood events. | Medium | 3 |
-| Nicholas | US 01.05.01 | Delete History Events | As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. | Low | 1 |
-| Tim | N/A | Documentation Touch Ups | Fixing issues with UML Diagram, fixing errors on Storyboard, and redeveloping the Product Backlog and Current Responsibilities entries | N/A | N/A |
-| Ansh | US 02.03.01 | Specify Social Interaction | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations. | Low | 2 |
-| Maria | N/A |Test Case Development | Development of further Test Cases for our currently implemented systems, this is not her job alone as we will of course help develop test cases where code is unclear, she is assigned as a primary developer | N/A | N/A | 
+Sprint 4: Photos-Chris
+UI Make nice/story board documentation - Tim
+Logo and colors - Nicholas
+Grant Follow Request - Maria Ansh 
+Back End Testing - Allen
 
 
-
-PLANNED WORK/SPRINTS
+COMPLETED WORK/SPRINTS
 ----------------------------------------
 READING WEEK Story Points: 10 Done: 2
 
@@ -27,9 +21,17 @@ READING WEEK Story Points: 10 Done: 2
 | Chris and Allen | US 06.02.01  | Map of User Events | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) to have an easier time generalising what moods I have where. | High | 5 |
 
 
+SPRINT 3: 4th - 8th November. Total Story Points: 9 Done: 9
 
-COMPLETED WORK/SPRINTS
-----------------------------------------
+| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- | --- |
+| Chris | US 06.01.01 | Attach Location | As a participant, I want to optionally attach my current location to a mood event to see if I have more of a specific mood at a specific place. | High | 3 |
+| Allen | US 04.02.01  | Mood Filter | As a participant, I want to filter my mood history list to show only mood events with a particular emotional state to better determine what puts me in those specific moods and not have to sift through all my mood events. | Medium | 3 |
+| Nicholas | US 01.05.01 | Delete History Events | As a participant, I want to delete a given mood event of mine so if I feel its unnecessary or pointless I can no longer have it. | Low | 1 |
+| Tim | N/A | Documentation Touch Ups | Fixing issues with UML Diagram, fixing errors on Storyboard, and redeveloping the Product Backlog and Current Responsibilities entries | N/A | N/A |
+| Ansh | US 02.03.01 | Specify Social Interaction | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so I can see how my moods generally are in given social situations. | Low | 2 |
+| Maria | N/A |Test Case Development | Development of further Test Cases for our currently implemented systems, this is not her job alone as we will of course help develop test cases where code is unclear, she is assigned as a primary developer | N/A | N/A | 
+
 
 SPRINT 2: 28th October - 3rd November Story Points: 7. Done: 7
 
