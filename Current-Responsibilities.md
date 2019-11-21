@@ -8,10 +8,18 @@ Logo and colors - Nicholas
 Grant Follow Request - Maria Ansh 
 Back End Testing - Allen
 
+| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- | --- |
+| Chris | US 02.02.01 | Photograph Attachment | As a participant, I want to express the reason why for a mood event using a photograph so that I have more accurate recordings of my moods and reasons. | Medium | 3 |
+| Tim | N/A | Story Board updating and UI clean up | Make things look nicer | N/A | N/A |
+| Nicholas | N/A | Color Scheme and Logo development and application | Make things look nicer | N/A | N/A |
+| Maria and Ansh | US 05.01.01	 | Sending Follow Requests | As a participant, I want to ask another participant to follow their most recent mood event to keep track of colleagues moods for a better understanding of the work environment. | Medium | 3 |
+| Maria and Ansh | US 05.02.01 | Granting Follow Requests | As a participant, I want to grant another participant permission to follow my most recent mood event so that they can see my moods only if I want them to. | High | 4 |	
+| Allen | N/A | Test Development | Test Case Development to avoid regression | N/A | N/A |
 
 COMPLETED WORK/SPRINTS
 ----------------------------------------
-READING WEEK Story Points: 10 Done: 2
+READING WEEK Story Points: 10 Done: 7
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
