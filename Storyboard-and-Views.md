@@ -4,27 +4,27 @@ Storyboard
 
 Login Screen
 ------------------------------------------------
-![Login](https://i.imgur.com/fr20hxD.png)
+![Login](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Log%20In.png)
 
 Mood History
 -----------------------------------------------
-![Mood History](https://i.imgur.com/V7foqyJ.png)
+![Mood History](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Mood%20History.png)
 
 Add
 -----------------------------------------------
-![Add](https://i.imgur.com/HgplycC.png)
+![Add](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Add.png)
 
 Edit
 -----------------------------------------------
-![Edit](https://i.imgur.com/IvgHopE.png)
+![Edit](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Edit.png)
 
 View
 -----------------------------------------------
-![View](https://i.imgur.com/a52VMmI.png)
+![View](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/View.png)
 
 Filter
 -----------------------------------------------
-![Filter](https://i.imgur.com/sGPjvLX.png)
+![Filter](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Filtered.png)
 
 Follow
 -----------------------------------------------
