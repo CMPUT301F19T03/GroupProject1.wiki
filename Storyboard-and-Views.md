@@ -28,23 +28,23 @@ Filter
 
 Follow
 -----------------------------------------------
-![Follow](https://i.imgur.com/fgVIjKm.png)
+![Follow](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Follow%20Search.png)
 
 Requests
 -----------------------------------------------
-![Requests](https://i.imgur.com/fLwyLXY.png)
+![Requests](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Follower%20Request%20List.png)
 
 Followed History
 -----------------------------------------------
-![Followed History](https://i.imgur.com/rp48ujA.png)
+![Followed History](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/View%20Followed.png)
 
 User Map
 -----------------------------------------------
-![User Map](https://i.imgur.com/vwXAfrJ.png)
+![User Map](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Map%2C%20Self.png)
 
 Followed Map
 -----------------------------------------------
-![Followed Map](https://i.imgur.com/DPubRUB.png)
+![Followed Map](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Map%20Other.png)
 
 
 
