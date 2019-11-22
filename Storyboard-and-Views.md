@@ -1,6 +1,6 @@
 Storyboard
 ------------------------------------------------
-![Storyboard](https://i.imgur.com/IBpbXwY.png)
+![Storyboard](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Storyboard.png)
 
 Login Screen
 ------------------------------------------------
