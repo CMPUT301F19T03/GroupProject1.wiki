@@ -2,11 +2,21 @@ Welcome to the GroupProject wiki!
 
 CURRENT WORK/SPRINT
 ----------------------------------------
-Sprint 4: Photos-Chris
-UI Make nice/story board documentation - Tim
-Logo and colors - Nicholas
-Grant Follow Request - Maria Ansh 
-Back End Testing - Allen
+Sprint 5 FINAL: 
+
+| Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
+| --- | --- | --- | --- | --- | --- |
+| Chris | N/A | UI Adjustment | UI Management to fit current view designs | N/A | N/A |
+| Nicholas | N/A | Color Scheme and Logo development and application | Make things look nicer | N/A | N/A |
+| Maria and Ansh | US 05.01.01 | Sending Follow Requests | As a participant, I want to ask another participant to follow their most recent mood event to keep track of colleagues moods for a better understanding of the work environment. | Medium | 3 |
+| Maria and Ansh | US 05.02.01 | Granting Follow Requests | As a participant, I want to grant another participant permission to follow my most recent mood event so that they can see my moods only if I want them to. | High | 4 |	
+| Maria and Ansh | US 05.03.01 | View Followed Moods | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) to see the most current representation of their moods and understand where they are emotionally. | High | 4 |
+| Allen and Tim | N/A | Test Development | Test Case Development to avoid regression | N/A | N/A |
+
+
+COMPLETED WORK/SPRINTS
+----------------------------------------
+Sprint 4
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
 | --- | --- | --- | --- | --- | --- |
@@ -17,8 +27,7 @@ Back End Testing - Allen
 | Maria and Ansh | US 05.02.01 | Granting Follow Requests | As a participant, I want to grant another participant permission to follow my most recent mood event so that they can see my moods only if I want them to. | High | 4 |	
 | Allen | N/A | Test Development | Test Case Development to avoid regression | N/A | N/A |
 
-COMPLETED WORK/SPRINTS
-----------------------------------------
+
 READING WEEK Story Points: 10 Done: 7
 
 | Worked on By | Requirement ID | Requirement Name | Rationale | Risk | Story Points | 
