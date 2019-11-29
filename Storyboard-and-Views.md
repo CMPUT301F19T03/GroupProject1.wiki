@@ -1,6 +1,6 @@
 Storyboard
 ------------------------------------------------
-![Storyboard](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Storyboard.png)
+![Storyboard](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/NewStoryboard.png)
 
 Login Screen
 ------------------------------------------------
@@ -8,7 +8,7 @@ Login Screen
 
 Mood History
 -----------------------------------------------
-![Mood History](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/Mood%20History.png)
+![Mood History](https://raw.githubusercontent.com/CMPUT301F19T03/GroupProject1/master/doc/Storyboard%20Doc/GitHubStory/New%20Mood%20History.png)
 
 Add
 -----------------------------------------------
